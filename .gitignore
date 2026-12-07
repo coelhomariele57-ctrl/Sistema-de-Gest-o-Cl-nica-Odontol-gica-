@@ -1,0 +1,13 @@
+# Banco de dados gerado pela demonstração
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
