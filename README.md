@@ -30,17 +30,17 @@ Desenvolvido durante o curso de Análise e Desenvolvimento de Sistemas para prat
 
 Requisitos: Python 3.8 ou superior. Não é preciso instalar nenhuma biblioteca, pois o projeto usa só a biblioteca padrão.
 
-```bash
+~~~bash
 git clone https://github.com/coelhomariele57-ctrl/Sistema-de-Gest-o-Cl-nica-Odontol-gica-.git
 cd Sistema-de-Gest-o-Cl-nica-Odontol-gica-
 python main.py
-```
+~~~
 
 O programa executa uma demonstração completa e mostra cada etapa no terminal. A cada execução o banco de demonstração (`clinica_demo.db`) é recriado do zero. As datas da demonstração são calculadas a partir do dia atual.
 
 ## Exemplo de saída
 
-```text
+~~~text
 [3] AGENDAMENTO DE CONSULTAS
   OK: consulta agendada: Maria Silva em 06/12/2026 às 09:00.
   ERRO: conflito! Dra. Ana Paula já tem consulta em 06/12/2026 às 09:00.
@@ -48,18 +48,18 @@ O programa executa uma demonstração completa e mostra cada etapa no terminal. 
 [8] CONTROLE DE ESTOQUE (FEFO)
   - Usado: 60 un. de Anestésico Lidocaína. Restante: 30 un.
   ERRO: 'Gaze Estéril' não encontrado (ou todos os lotes vencidos).
-```
+~~~
 
 Todos os nomes, CPFs e telefones usados na demonstração são fictícios.
 
 ## Estrutura do projeto
 
-```text
+~~~text
 .
 ├── main.py       # classes, banco de dados, algoritmos e demonstração
 ├── README.md
 └── .gitignore
-```
+~~~
 
 ## Próximos passos
 
